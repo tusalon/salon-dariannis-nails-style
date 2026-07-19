@@ -1,0 +1,22 @@
+{
+  "name": "Salón Dariannis Nails Style",
+  "short_name": "Salón",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/salon-dariannis-nails-style/",
+  "scope": "/salon-dariannis-nails-style/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/salon-dariannis-nails-style/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/salon-dariannis-nails-style/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
